@@ -9,8 +9,10 @@ The VLSM tag follows the supplied lab label. The accompanying written HR/Sales a
 
 - [Lab Final.pkt](Lab%20Final.pkt) — **Subnetting · VLSM · Final**: ID-based lab with two Finance PCs (user-reported). See [detailed tables and configuration](Lab-Final.md).
 
+- [ccna1sm_1_1_solved.pka](ccna1sm_1_1_solved.pka) — **CCNA1 · Activity**: supplied Packet Tracer activity file. Completion and assessment results have not been verified here.
+
 ## Opening files
 
-Download the raw .pkt file, or download and extract the repository ZIP, then open it in Cisco Packet Tracer.
+Download the raw .pkt or .pka file, or download and extract the repository ZIP, then open it in Cisco Packet Tracer.
 
 Future CCNA1 simulations can be added here and listed with their topic tags. Record actual connectivity results separately from expected verification steps.
