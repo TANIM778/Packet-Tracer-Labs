@@ -1,0 +1,14 @@
+# CCNA1
+
+Packet Tracer simulations for CCNA1. Topic tags describe each task without separating these course files into different folders.
+
+- [Subnetting.pkt](Subnetting.pkt) — **Subnetting · Basic**: introductory subnetting simulation.
+- [vlsm.pkt](vlsm.pkt) — **Subnetting · VLSM**: simulation supplied with the departmental lab. See the [task documentation](Class-B-HR-Sales.md).
+
+The VLSM tag follows the supplied lab label. The accompanying written HR/Sales addressing plan uses equal-size /20 subnets; the saved simulation has not been inspected or run here.
+
+## Opening files
+
+Download the raw .pkt file, or download and extract the repository ZIP, then open it in Cisco Packet Tracer.
+
+Future CCNA1 simulations can be added here and listed with their topic tags. Record actual connectivity results separately from expected verification steps.

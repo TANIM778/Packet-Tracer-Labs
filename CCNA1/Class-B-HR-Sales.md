@@ -1,8 +1,8 @@
 # Class B subnetting: HR and Sales
 
-[Open simulation](vlsm.pkt) · [All subnetting labs](../)
+[Open simulation](vlsm.pkt) · [CCNA1 labs](README.md)
 
-Filename preserved from the supplied file. This documented exercise uses fixed-length /20 subnets, not VLSM.
+Tags: **Subnetting · VLSM** (supplied lab label). The written addressing plan below uses fixed-length /20 subnets.
 
 ### Objective and assumptions
 
