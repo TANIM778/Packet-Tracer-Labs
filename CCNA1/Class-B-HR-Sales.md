@@ -8,7 +8,7 @@ Tags: **Subnetting · VLSM** (supplied lab label). The written addressing plan b
 
 Use 172.168.0.0/16 for a company with 14 departments. Connect HR (4th subnet) and Sales (6th subnet) through one router, with five PCs and one switch per department.
 
-The assignment calls the second department both Sales and IT. This plan treats IT as Sales and counts 172.168.0.0/20 as the first subnet. These are assumptions, not instructor-confirmed conventions.
+The assignment calls the second department both Sales and IT. I treat IT as Sales and count 172.168.0.0/20 as the first subnet. I have not confirmed these conventions with my instructor.
 
 ### Subnet calculation
 
@@ -87,7 +87,7 @@ Also ping 172.168.48.1 from a Sales PC. Repeat an initial ping if ARP resolution
 
 ### Review and verification status
 
-The written subnet calculations, host addresses, and gateway choices have been checked. The repository owner confirms that the simulation was run on their PC and worked successfully (reported December 9, 2026). The binary simulation is preserved unchanged. The commands above provide a repeatable verification procedure; individual command outputs have not been recorded.
+I ran this simulation on my PC, and it worked successfully. I kept the simulation file unchanged when uploading it. The commands above provide a repeatable verification procedure; I have not included individual command outputs.
 
 172.168.0.0/16 is retained exactly as required by the assignment. It is public address space and should be confined to this isolated simulation. The private 172 range is 172.16.0.0/12.
 
