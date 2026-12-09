@@ -11,6 +11,8 @@ The VLSM tag follows the supplied lab label. The accompanying written HR/Sales a
 
 - [ccna1sm_1_1_solved.pka](ccna1sm_1_1_solved.pka) — **CCNA1 · Activity**: supplied Packet Tracer activity file. Completion and assessment results have not been verified here.
 
+- [16.4.6-packet-tracer---configure-secure-passwords-and-ssh.pka](16.4.6-packet-tracer---configure-secure-passwords-and-ssh.pka) — **Security · Passwords · SSH**: Packet Tracer activity 16.4.6. Completion and assessment results have not been verified here.
+
 ## Opening files
 
 Download the raw .pkt or .pka file, or download and extract the repository ZIP, then open it in Cisco Packet Tracer.
