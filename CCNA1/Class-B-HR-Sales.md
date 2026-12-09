@@ -87,7 +87,7 @@ Also ping 172.168.48.1 from a Sales PC. Repeat an initial ping if ARP resolution
 
 ### Review and verification status
 
-The written subnet calculations, host addresses, and gateway choices have been checked. The supplied binary simulation was uploaded unchanged. Its saved topology, device configuration, and end-to-end connectivity have not been inspected or executed in Packet Tracer here. The commands above are a verification procedure, not recorded passing results.
+The written subnet calculations, host addresses, and gateway choices have been checked. The repository owner confirms that the simulation was run on their PC and worked successfully (reported December 9, 2026). The binary simulation is preserved unchanged. The commands above provide a repeatable verification procedure; individual command outputs have not been recorded.
 
 172.168.0.0/16 is retained exactly as required by the assignment. It is public address space and should be confined to this isolated simulation. The private 172 range is 172.16.0.0/12.
 
