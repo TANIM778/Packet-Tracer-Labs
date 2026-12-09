@@ -7,6 +7,8 @@ Packet Tracer simulations for CCNA1. Topic tags describe each task without separ
 
 The VLSM tag follows the supplied lab label. The accompanying written HR/Sales addressing plan uses equal-size /20 subnets; the saved simulation has not been inspected or run here.
 
+- [Lab Final.pkt](Lab%20Final.pkt) — **Subnetting · VLSM · Final**: ID-based lab with two Finance PCs (user-reported). See [detailed tables and configuration](Lab-Final.md).
+
 ## Opening files
 
 Download the raw .pkt file, or download and extract the repository ZIP, then open it in Cisco Packet Tracer.
