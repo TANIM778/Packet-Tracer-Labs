@@ -54,7 +54,7 @@ The /26 option leaves 58 usable addresses beyond four departmental hosts, or 57 
 
 Host ordinal = network address + ordinal. Router addresses are reserved separately, with no conflict with listed PCs.
 
-The user reports that only two Finance PCs were added because the requested host ordinals do not fit /29. The plan lists the valid requested ordinals 1 and 5. Four ordinary PCs would fit in /29, but the specific ordinals 27 and 52 do not.
+I added two Finance PCs because the requested host ordinals 27 and 52 do not fit /29. My addressing plan lists the valid requested ordinals 1 and 5. Four ordinary PCs would fit in /29, but the specific ordinals 27 and 52 do not.
 
 ## Router and topology
 
@@ -102,6 +102,6 @@ Retry an initial ping if ARP resolution causes a timeout. Check PC masks and gat
 
 ## Review status
 
-The supplied written design was reviewed and its Finance conflict documented. The repository owner confirms that the simulation was run on their PC and worked successfully (reported December 9, 2026), using two Finance PCs. The original Lab Final.pkt is preserved unchanged. The /29 commands describe the two-PC variant; the /26 table is an alternative only. The verification table provides repeatable checks; individual command outputs have not been recorded.
+I ran this simulation on my PC with two Finance PCs, and it worked successfully. I documented the Finance addressing conflict and kept the original Lab Final.pkt unchanged when uploading it. The /29 commands describe my two-PC variant; the /26 table is an alternative only. The verification table provides repeatable checks; I have not included individual command outputs.
 
 172.168.0.0/16 is retained as required for the isolated lab. It is public address space; the private 172 block is 172.16.0.0/12.
