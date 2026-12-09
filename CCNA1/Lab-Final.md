@@ -54,7 +54,7 @@ The /26 option leaves 58 usable addresses beyond four departmental hosts, or 57 
 
 Host ordinal = network address + ordinal. Router addresses are reserved separately, with no conflict with listed PCs.
 
-The user reports that only two Finance PCs were added because the requested host ordinals do not fit /29. The plan lists the valid requested ordinals 1 and 5; the saved file has not been inspected here. Four ordinary PCs would fit in /29, but the specific ordinals 27 and 52 do not.
+The user reports that only two Finance PCs were added because the requested host ordinals do not fit /29. The plan lists the valid requested ordinals 1 and 5. Four ordinary PCs would fit in /29, but the specific ordinals 27 and 52 do not.
 
 ## Router and topology
 
@@ -84,7 +84,7 @@ write memory
 
 No static routes are required for these two directly connected networks. Marketing and Sales are allocated but are not required to be connected in this topology.
 
-## Verification procedure — not recorded results
+## Verification procedure
 
 | Source | Command or check | Expected outcome |
 | --- | --- | --- |
@@ -102,6 +102,6 @@ Retry an initial ping if ARP resolution causes a timeout. Check PC masks and gat
 
 ## Review status
 
-The supplied written design was reviewed and its Finance conflict documented. The original Lab Final.pkt is uploaded unchanged; its saved addressing, topology, and connectivity have not been inspected or executed here. The user reports a two-PC Finance implementation. The /29 commands above describe the intended two-PC variant; the /26 table is an alternative only. This document does not claim the saved configuration has been verified or the tests have passed.
+The supplied written design was reviewed and its Finance conflict documented. The repository owner confirms that the simulation was run on their PC and worked successfully (reported December 9, 2026), using two Finance PCs. The original Lab Final.pkt is preserved unchanged. The /29 commands describe the two-PC variant; the /26 table is an alternative only. The verification table provides repeatable checks; individual command outputs have not been recorded.
 
 172.168.0.0/16 is retained as required for the isolated lab. It is public address space; the private 172 block is 172.16.0.0/12.
